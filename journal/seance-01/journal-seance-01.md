@@ -43,11 +43,13 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse :meta viewport sert a regler la largeur de l'ecran pour eviter la page version minitiature .
+thead et tbody permet de separer la tete et corps d'un tableau
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : id c est identifiant des eléments navigateur comme css.
+name est le nom de variable envoyée au serveur
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
