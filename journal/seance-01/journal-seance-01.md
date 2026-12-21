@@ -53,7 +53,8 @@ name est le nom de variable envoyée au serveur
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : largeur c est 854px .
+c'est la classe navbar-expand-lg
 
 ---
 
